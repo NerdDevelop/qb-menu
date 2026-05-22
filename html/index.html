@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- Copyright (c) Nerd - All Rights Reserved
+     Author: Nerd <nerd.developer.com@gmail.com> | v1.0.0
+     Unauthorized copying, modification, distribution, or sale is prohibited. -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>qb-menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/v4-shims.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/v5-font-face.min.css">
+    <!-- Material Icons fallback (snake_case names like directions_car, local_police) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="menu-root" class="menu-root hidden" data-position="right">
+
+        <!-- decorative corner dots -->
+        <span class="dot dot-tl"></span>
+        <span class="dot dot-tr"></span>
+        <span class="dot dot-bl"></span>
+        <span class="dot dot-br"></span>
+
+        <!-- header (brand / sub / close, filled by JS from meta) -->
+        <header class="menu-header">
+            <div class="menu-header__left">
+                <span class="menu-header__mark">
+                    <i class="fa-solid fa-asterisk"></i>
+                </span>
+                <div class="menu-header__titles">
+                    <span class="menu-header__brand" id="menu-brand"></span>
+                    <span class="menu-header__sub" id="menu-sub"></span>
+                </div>
+            </div>
+            <button class="menu-header__close" id="menu-close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </header>
+
+        <!-- body -->
+        <div class="menu-body">
+            <ul class="menu-list" id="menu-list"></ul>
+        </div>
+
+        <!-- footer (brand filled by JS from meta) -->
+        <footer class="menu-footer">
+            <span class="menu-footer__brand" id="menu-footer-brand"></span>
+        </footer>
+    </div>
+
+    <!-- hover image preview (item.image, e.g. inventory item images) -->
+    <div id="menu-image-hover" class="menu-image-hover" style="display:none">
+        <img id="menu-image-hover-img" alt="" />
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
